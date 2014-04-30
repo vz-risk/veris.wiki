@@ -30,20 +30,21 @@ This section captures general information about the incident. The main purpose i
 # Victim Demographics
 _View the main article on the [victim](victim) fields._
 
-blah
-# Discovery & Response
-_View the main article on the [discovery](discovery) fields._
+The Victim Demographics section describes (but does not identify) the organization affected by the incident. The primary purpose is to aid comparisons between different types of organizations (across industries, sizes, regions, etc) or departments within a single organization. While any number of organizational characteristics could be tracked, those listed below provide an adequate basis for interesting and useful comparisons.
 
-blah
+Organizations using VERIS to track incidents internally may (depending on circumstances) want to pre-populate some or all of the demographic variables rather than prompting the user for them upon each submission.
+
+# Discovery & Response
+_View the main article on the [response](response) fields._
+
+This section focuses on the timeline of the events, how the incident was discovered, and lessons learned during the response and remediation process. It provides useful insight into the detection and defensive capabilities of the organization and helps identify corrective actions needed place to detect and/or prevent similar incidents in the future.
+
 # Impact Assessment
 _View the main article on the [impact](impact) fields._
 
-blah
-# Timeline
-_View the main article on the [timeline](timeline) fields._
+One of the more important pieces of information about an incident is the impact it has on the organization. Unfortunately the true scope and extent of consequences can be difficult to measure since a wide array of tangible and intangible costs can be involved. With this in mind, the VERIS leverages three perspectives of impact in order to provide an understanding and measure of consequence associated with the incident. Together they seek to 1) categorize the varieties of losses experienced, 2) estimate their magnitude, and 3) capture a qualitative assessment of the overall effect on the organization.
 
-blah
 # Plus
 _View the main article on the [plus](plus) fields._
 
-blah
+Organizations may wish to record additional details about a security incident that are not included in the VERIS framework or fields that would not want to share with other organizations. The plus section of the VERIS framework is a catch-all where organizations can put whatever they want without fear of invalidating an incident.
