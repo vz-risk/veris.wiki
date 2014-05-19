@@ -42,7 +42,7 @@ _If the actor is a former employee, then make sure to select the External variet
 * Unknown : Unknown
 * Other : Other
 
-# Name
+# Actor.external.name
 **Applies to external actors**  
 **Question text:** What are the names of the external actors were involved?  
 **Purpose:** Names can be used to track a threat actor over time or to link threat actors described to different intelligence groups  
