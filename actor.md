@@ -7,7 +7,7 @@ _VERIS classification note: If the actor’s role in the breach is limited to a 
 External threats originate from sources outside of the organization and its network of partners. Examples include criminal groups, lone hackers, former employees, and government entities. Also includes God (as in “acts of”), “Mother Nature,” and random chance. Typically, no trust or privilege is implied for external entities.
 
 VERIS version 1.3 defines the following variables for external actors:
-* Motive **(Required)**
+* [Motive](https://github.com/vz-risk/veris/wiki/Actor-Enumerations#motive) **(Required)**
 * Country **(Required)**
 * Variety **(Required)**
 * Region
@@ -18,7 +18,7 @@ VERIS version 1.3 defines the following variables for external actors:
 Internal threats are those originating from within the organization. This encompasses company full-time employees, independent contractors, interns, and other staff. Insiders are trusted and privileged (some more than others).
 
 VERIS version 1.3 defines the following variables for internal actors:
-* Motive **(Required)**
+* [Motive](https://github.com/vz-risk/veris/wiki/Actor-Enumerations#motive) **(Required)**
 * Variety **(Required)**
 * Job Change
 * Notes
@@ -27,9 +27,8 @@ VERIS version 1.3 defines the following variables for internal actors:
 Partners include any third party sharing a business relationship with the organization. This includes suppliers, vendors, hosting providers, outsourced IT support, etc. some level of trust and privilege is usually implied between business partners.
 
 VERIS version 1.3 defines the following variables for partner actors
-* Motive **(Required)**
+* [Motive](https://github.com/vz-risk/veris/wiki/Actor-Enumerations#motive) **(Required)**
 * Country **(Required)**
 * Region
 * Industry
 * Notes
-
