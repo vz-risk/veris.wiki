@@ -32,3 +32,10 @@ VERIS version 1.3 defines the following variables for partner actors
 * [Region](https://github.com/vz-risk/veris/wiki/Demographic-Codes#region-code)
 * [Industry](https://github.com/vz-risk/veris/wiki/Demographic-Codes#industry-code)
 * [Notes](https://github.com/vz-risk/veris/wiki/Actor-Variables#notes)
+
+## Unknown Actors
+Actor is a required field in VERIS, however in some cases the analyst has no idea if the threat actor was internal, external, or partner. In these cases, the analyst should put Unknown as the actor. Unknown actor has no subfields and is represented by an empty object when the incident is converted to JSON. 
+
+`"actor" : {  
+  "unknown" : {}  
+}`
