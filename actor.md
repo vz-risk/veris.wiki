@@ -1,0 +1,35 @@
+# Threat Actors
+Entities that cause or contribute to an incident are referred to as threat actors. There can be more than one actor involved in any particular incident, and their actions can be malicious or non-malicious, intentional or unintentional, causal or contributory. VERIS recognizes three primary categories of threat actors - External, Internal, and Partner.
+
+_VERIS classification note: If the actor’s role in the breach is limited to a contributory error, the actor would not be included here. For example, if an insider’s unintentional misconfiguration of an application left it vulnerable to attack, the insider would not be considered a threat actor if the application were successfully breached by another actor. An insider who deliberately steals data or whose inappropriate behavior (e.g., policy violations) facilitated the breach would be considered a threat actor in the breach._
+
+## External Actors 
+External threats originate from sources outside of the organization and its network of partners. Examples include criminal groups, lone hackers, former employees, and government entities. Also includes God (as in “acts of”), “Mother Nature,” and random chance. Typically, no trust or privilege is implied for external entities.
+
+VERIS version 1.3 defines the following variables for external actors:
+* Motive **(Required)**
+* Country **(Required)**
+* Variety **(Required)**
+* Region
+* Name
+* Notes
+
+## Internal Actors
+Internal threats are those originating from within the organization. This encompasses company full-time employees, independent contractors, interns, and other staff. Insiders are trusted and privileged (some more than others).
+
+VERIS version 1.3 defines the following variables for internal actors:
+* Motive **(Required)**
+* Variety **(Required)**
+* Job Change
+* Notes
+
+## Partner Actors
+Partners include any third party sharing a business relationship with the organization. This includes suppliers, vendors, hosting providers, outsourced IT support, etc. some level of trust and privilege is usually implied between business partners.
+
+VERIS version 1.3 defines the following variables for partner actors
+* Motive **(Required)**
+* Country **(Required)**
+* Region
+* Industry
+* Notes
+
