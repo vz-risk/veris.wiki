@@ -70,7 +70,7 @@ Name is an array of strings. Each string should be a unique name given to the th
 
 # Actor.internal.variety
 **Question text:** What varieties of internal actors were involved?  
-**User notes:** If the employee resigned or was let go before the incident, select “former employee” under External actors instead.
+**User notes:** If the employee resigned or was let go before the incident, select “former employee” under External actors instead.  
 **Purpose:** Identifying the specific variety helps assess the resources, capabilities, and tendencies of the actor.
 
 ## Values
