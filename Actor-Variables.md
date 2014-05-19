@@ -41,3 +41,12 @@ _If the actor is a former employee, then make sure to select the External variet
 * Unaffiliated : Unaffiliated person(s)
 * Unknown : Unknown
 * Other : Other
+
+# Name
+**Applies to external actors**  
+**Question text:** What are the names of the external actors were involved?  
+**Purpose:** Names can be used to track a threat actor over time or to link threat actors described to different intelligence groups  
+
+Name is an array of strings. Each string should be a unique name given to the threat actor. The name can be the actual name of a person, a code name given by an intelligence group, or a handle used by the actor.
+# Notes
+This is just a free-text field where the analyst can record any relevant information that was not adequately described by the other variables or which explains the choices the analyst made in coding the incident.
