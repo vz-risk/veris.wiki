@@ -11,8 +11,8 @@ VERIS version 1.3 defines the following variables for external actors:
 * [Country](https://github.com/vz-risk/veris/wiki/Demographic-Codes#country) **(Required)**
 * [Variety](https://github.com/vz-risk/veris/wiki/Actor-Variables#actorexternalvariety) **(Required)**
 * [Region](https://github.com/vz-risk/veris/wiki/Demographic-Codes#region-code)
-* Name
-* Notes
+* [Name](https://github.com/vz-risk/veris/wiki/Actor-Variables#actorexternalname)
+* [Notes](https://github.com/vz-risk/veris/wiki/Actor-Variables#notes)
 
 ## Internal Actors
 Internal threats are those originating from within the organization. This encompasses company full-time employees, independent contractors, interns, and other staff. Insiders are trusted and privileged (some more than others).
@@ -21,7 +21,7 @@ VERIS version 1.3 defines the following variables for internal actors:
 * [Motive](https://github.com/vz-risk/veris/wiki/Actor-Variables#motive) **(Required)**
 * Variety **(Required)**
 * Job Change
-* Notes
+* [Notes](https://github.com/vz-risk/veris/wiki/Actor-Variables#notes)
 
 ## Partner Actors
 Partners include any third party sharing a business relationship with the organization. This includes suppliers, vendors, hosting providers, outsourced IT support, etc. some level of trust and privilege is usually implied between business partners.
@@ -31,4 +31,4 @@ VERIS version 1.3 defines the following variables for partner actors
 * [Country](https://github.com/vz-risk/veris/wiki/Demographic-Codes#country) **(Required)**
 * [Region](https://github.com/vz-risk/veris/wiki/Demographic-Codes#region-code)
 * [Industry](https://github.com/vz-risk/veris/wiki/Demographic-Codes#industry-code)
-* Notes
+* [Notes](https://github.com/vz-risk/veris/wiki/Actor-Variables#notes)
