@@ -54,17 +54,18 @@ Name is an array of strings. Each string should be a unique name given to the th
 **Question text:** Were there any recent job actions involving the internal actor?  
 **Purpose:** Used to track how job actions may influence an internal actor to take action.
 
-Hired : Recently hired
-Promoted : Recently promoted
-Lateral move : Lateral move
-Resigned : Recently resigned
-Let go : Fired, laid off, or let go
-Demoted : Recently demoted or hours reduced
-Passed over : Recently passed over for promotion
-Unknown : Unknown
-Other : Other
-Reprimanded : Recently reprimanded
-Job eval : Recent poor job evaluation
-Personal issues : Personal issues
+* Hired : Recently hired
+* Promoted : Recently promoted
+* Lateral move : Lateral move
+* Resigned : Recently resigned
+* Let go : Fired, laid off, or let go
+* Demoted : Recently demoted or hours reduced
+* Passed over : Recently passed over for promotion
+* Unknown : Unknown
+* Other : Other
+* Reprimanded : Recently reprimanded
+* Job eval : Recent poor job evaluation
+* Personal issues : Personal issues
+
 # Notes
 This is just a free-text field where the analyst can record any relevant information that was not adequately described by the other variables or which explains the choices the analyst made in coding the incident.
