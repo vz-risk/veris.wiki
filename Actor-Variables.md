@@ -48,5 +48,23 @@ _If the actor is a former employee, then make sure to select the External variet
 **Purpose:** Names can be used to track a threat actor over time or to link threat actors described to different intelligence groups  
 
 Name is an array of strings. Each string should be a unique name given to the threat actor. The name can be the actual name of a person, a code name given by an intelligence group, or a handle used by the actor.
+
+# Actor.internal.job_change
+**Applies to internal actors**  
+**Question text:** Were there any recent job actions involving the internal actor?  
+**Purpose:** Used to track how job actions may influence an internal actor to take action.
+
+Hired : Recently hired
+Promoted : Recently promoted
+Lateral move : Lateral move
+Resigned : Recently resigned
+Let go : Fired, laid off, or let go
+Demoted : Recently demoted or hours reduced
+Passed over : Recently passed over for promotion
+Unknown : Unknown
+Other : Other
+Reprimanded : Recently reprimanded
+Job eval : Recent poor job evaluation
+Personal issues : Personal issues
 # Notes
 This is just a free-text field where the analyst can record any relevant information that was not adequately described by the other variables or which explains the choices the analyst made in coding the incident.
