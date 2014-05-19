@@ -19,7 +19,7 @@ Internal threats are those originating from within the organization. This encomp
 
 VERIS version 1.3 defines the following variables for internal actors:
 * [Motive](https://github.com/vz-risk/veris/wiki/Actor-Variables#motive) **(Required)**
-* Variety **(Required)**
+* [Variety](https://github.com/vz-risk/veris/wiki/Actor-Variables#actorinternalvariety) **(Required)**
 * [Job change](https://github.com/vz-risk/veris/wiki/Actor-Variables#actorinternaljob_change)
 * [Notes](https://github.com/vz-risk/veris/wiki/Actor-Variables#notes)
 
