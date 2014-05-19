@@ -9,7 +9,7 @@ External threats originate from sources outside of the organization and its netw
 VERIS version 1.3 defines the following variables for external actors:
 * [Motive](https://github.com/vz-risk/veris/wiki/Actor-Enumerations#motive) **(Required)**
 * Country **(Required)**
-* Variety **(Required)**
+* [Variety](https://github.com/vz-risk/veris/wiki/Actor-Enumerations#actorexternalvariety) **(Required)**
 * Region
 * Name
 * Notes
