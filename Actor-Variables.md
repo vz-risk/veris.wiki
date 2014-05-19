@@ -54,6 +54,7 @@ Name is an array of strings. Each string should be a unique name given to the th
 **Question text:** Were there any recent job actions involving the internal actor?  
 **Purpose:** Used to track how job actions may influence an internal actor to take action.
 
+## Values
 * Hired : Recently hired
 * Promoted : Recently promoted
 * Lateral move : Lateral move
@@ -66,6 +67,28 @@ Name is an array of strings. Each string should be a unique name given to the th
 * Reprimanded : Recently reprimanded
 * Job eval : Recent poor job evaluation
 * Personal issues : Personal issues
+
+# Actor.internal.variety
+**Question text:** What varieties of internal actors were involved?  
+**User notes:** If the employee resigned or was let go before the incident, select “former employee” under External actors instead.
+**Purpose:** Identifying the specific variety helps assess the resources, capabilities, and tendencies of the actor.
+
+## Values
+* Auditor : Auditor
+* Call center : Call center staff
+* Cashier : Cashier, teller, or waiter
+* End-user : End-user or regular employee
+* Executive : Executive or upper management
+* Finance : Finance or accounting staff
+* Helpdesk : Helpdesk staff
+* Human resources : Human resources staff
+* Maintenance : Maintenance or janitorial staff
+* Manager : Manager or supervisor
+* Guard : Security guard
+* Developer : Software developer
+* System admin : System or network administrator
+* Unknown : Unknown
+* Other : Other
 
 # Notes
 This is just a free-text field where the analyst can record any relevant information that was not adequately described by the other variables or which explains the choices the analyst made in coding the incident.
