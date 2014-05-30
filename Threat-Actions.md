@@ -50,3 +50,20 @@ VERIS version 1.3 defines the following variables for physical actions:
 * variety __(required)__
 * vector __(required)__
 * notes
+
+## Error
+Error broadly encompasses anything done (or left undone) incorrectly or inadvertently. Includes omissions, misconfigurations, programming errors, trips and spills, malfunctions, etc. It does NOT include something done (or left undone) intentionally or by default that later proves to be unwise or inadequate.
+
+VERIS version 1.3 defines the following variables for error actions:
+* variety __(required)__
+* vector __(required)__
+* notes
+
+## Environmental
+The Environmental category not only includes natural events such as earthquakes and floods, but also hazards associated with the immediate environment or infrastructure in which assets are located. The latter encompasses power failures, electrical interference, pipe leaks, and atmospheric conditions.
+
+_VERIS classification note: Every incident needs to have an Actor. In the case of incidents where there was an environmental action the Actor should be recorded as an external actor with a motive of "Force majeure". Country and motive set to NA._
+
+VERIS version 1.3 defines the following variables for environmental actions:
+* variety __(required)__
+* notes
