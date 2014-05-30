@@ -4,7 +4,7 @@ The Vocabulary for Event Recording and Incident Sharing (VERIS) is a framework a
 The VERIS framework is made up of sub-sections for capturing metadata about a security incident and free form text fields for capturing information that doesn't fit well in the other fields. The VERIS framework consists of high-level fields from the A4 Model (an Actor takes an Action against an Asset's Attributes). Additionally, the framework collects information about the victim organization, the timeline of the event, impact, discovery, and incident tracking. VERIS also includes a free-for-all section where organizations can add variables that they want to collect that are not included in the framework.
 
 # Actor 
-_View the main article on the [actor](actor) fields._
+_View the main article on the [actor](Threat Actors) fields._
 
 Entities that cause or contribute to an incident are referred to as threat actors. There can be more than one actor involved in any particular incident, and their actions can be malicious or non-malicious, intentional or unintentional, causal or contributory. VERIS recognizes three primary categories of threat actors - external, Internal, and partner. VERIS also has an Unknown actor for cases where the analyst is not able to determine a more appropriate choice.
 
