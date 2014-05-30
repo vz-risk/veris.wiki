@@ -1,4 +1,4 @@
-These are the enumerations defined in VERIS version 1.3 for subfields in Internal Actor, External Actor, and Partner Actor
+These are the enumerations and free-text fields defined in VERIS version 1.3 for subfields in Internal Actor, External Actor, and Partner Actor
 
 # Motive
 **Applies to External, Internal, and Partner**  
