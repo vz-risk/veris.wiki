@@ -7,9 +7,9 @@ Malware is any malicious software, script, or code run on a device that alters i
 VERIS version 1.3 defines the following variables for malware actions:
 * [variety](Action-Variables#actionmalwarevariety) __(required)__
 * [vector](Action-Variables#actionmalwarevector) __(required)__
-* cve
-* name
-* notes
+* [cve](Action-Variables#actionmalwarecve)
+* [name](Action-Variables#actionmalwarename)
+* [notes](Action-Variables#notes)
 
 # Hacking
 Hacking is defined within VERIS as all attempts to intentionally access or harm information assets without (or exceeding) authorization by circumventing or thwarting logical security mechanisms. Includes brute force, SQL injection, cryptanalysis, denial of service attacks, etc.
@@ -20,7 +20,7 @@ VERIS version 1.3 defines the following variables for hacking actions:
 * variety __(required)__
 * vector __(required)__
 * cve
-* notes
+* [notes](Action-Variables#notes)
 
 # Social
 Social tactics employ deception, manipulation, intimidation, etc to exploit the human element, or users, of information assets. Includes pretexting, phishing, blackmail, threats, scams, etc.
@@ -29,7 +29,7 @@ VERIS version 1.3 defines the following variables for social actions:
 * variety __(required)__
 * vector __(required)__
 * target __(required)__
-* notes
+* [notes](Action-Variables#notes)
 
 # Misuse
 Misuse is defined as the use of entrusted organizational resources or privileges for any purpose or manner contrary to that which was intended. Includes administrative abuse, use policy violations, use of non-approved assets, etc. These actions can be malicious or non-malicious in nature. Misuse is exclusive to parties that enjoy a degree of trust from the organization, such as insiders and partners.
@@ -39,7 +39,7 @@ _VERIS classification note: There is an action category for Hacking and for Misu
 VERIS version 1.3 defines the following variables for misuse actions:
 * variety __(required)__
 * vector __(required)__
-* notes
+* [notes](Action-Variables#notes)
 
 # Physical
 Physical actions encompass deliberate threats that involve proximity, possession, or force. Includes theft, tampering, snooping, sabotage, local device access, assault, etc.
@@ -49,7 +49,7 @@ _VERIS classification note: Natural hazards and power failures are often classif
 VERIS version 1.3 defines the following variables for physical actions:
 * variety __(required)__
 * vector __(required)__
-* notes
+* [notes](Action-Variables#notes)
 
 # Error
 Error broadly encompasses anything done (or left undone) incorrectly or inadvertently. Includes omissions, misconfigurations, programming errors, trips and spills, malfunctions, etc. It does NOT include something done (or left undone) intentionally or by default that later proves to be unwise or inadequate.
@@ -57,7 +57,7 @@ Error broadly encompasses anything done (or left undone) incorrectly or inadvert
 VERIS version 1.3 defines the following variables for error actions:
 * variety __(required)__
 * vector __(required)__
-* notes
+* [notes](Action-Variables#notes)
 
 # Environmental
 The Environmental category not only includes natural events such as earthquakes and floods, but also hazards associated with the immediate environment or infrastructure in which assets are located. The latter encompasses power failures, electrical interference, pipe leaks, and atmospheric conditions.
@@ -66,4 +66,4 @@ _VERIS classification note: Every incident needs to have an Actor. In the case o
 
 VERIS version 1.3 defines the following variables for environmental actions:
 * variety __(required)__
-* notes
+* [notes](Action-Variables#notes)
