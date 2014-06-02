@@ -2,7 +2,7 @@ These are the enumerations and free-text fields defined in VERIS version 1.3 for
 
 # Motive
 **Applies to External, Internal, and Partner**  
-** Question Text:** What motives drove the actor(s) to act?  
+**Question Text:** What motives drove the actor(s) to act?  
 **Purpose:** Motive is an key component of understanding and defending against intelligent threat actors.  
 **Developer notes:** While this is common to all categories of actors, it is inherited and associated with each. In other words, if an incident involves both an external actors and an internal actor, different motives may be assigned for each.
 
