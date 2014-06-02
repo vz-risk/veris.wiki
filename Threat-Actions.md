@@ -18,7 +18,7 @@ _VERIS classification note: There is an action category for Hacking and for Misu
 
 VERIS version 1.3 defines the following variables for hacking actions:
 * [variety](Action-Variables#actionhackingvariety) __(required)__
-* vector __(required)__
+* [vector](Action-Variables#actionhackingvector) __(required)__
 * cve
 * [notes](Action-Variables#notes)
 
