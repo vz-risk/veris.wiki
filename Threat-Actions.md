@@ -6,7 +6,7 @@ Malware is any malicious software, script, or code run on a device that alters i
 
 VERIS version 1.3 defines the following variables for malware actions:
 * [variety](Action-Variables#actionmalwarevariety) __(required)__
-* vector __(required)__
+* [vector](Action-Variables#actionmalwarevector) __(required)__
 * cve
 * name
 * notes
