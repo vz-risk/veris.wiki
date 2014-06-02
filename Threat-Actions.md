@@ -26,8 +26,8 @@ VERIS version 1.3 defines the following variables for hacking actions:
 Social tactics employ deception, manipulation, intimidation, etc to exploit the human element, or users, of information assets. Includes pretexting, phishing, blackmail, threats, scams, etc.
 
 VERIS version 1.3 defines the following variables for social actions:
-* variety __(required)__
-* vector __(required)__
+* [variety](Action-Variables#actionsocialvariety) __(required)__
+* [vector](Action-Variables#actionsocialvector) __(required)__
 * target __(required)__
 * [notes](Action-Variables#notes)
 
