@@ -7,6 +7,7 @@ These are the enumerations and free-text fields defined in VERIS version 1.3 for
 **Developer notes:** While this is common to all categories of actors, it is inherited and associated with each. In other words, if an incident involves both an external actors and an internal actor, different motives may be assigned for each.
 
 ## Values
+**Multi-select: choose all that apply**
 * NA : Not Applicable (unintentional action)
 * Espionage : Espionage or competitive advantage
 * Fear : Fear or duress
@@ -27,6 +28,7 @@ These are the enumerations and free-text fields defined in VERIS version 1.3 for
 _If the actor is a former employee, then make sure to select the External variety of “Former employee” instead of an insider. If the former employee uses their still-active account, that falls under Misuse._
 
 ## Values
+**Multi-select: choose all that apply**
 * Acquaintance: Relative or acquaintance of employee
 * Activist : Activist group
 * Auditor : Auditor
@@ -55,6 +57,7 @@ Name is an array of strings. Each string should be a unique name given to the th
 **Purpose:** Used to track how job actions may influence an internal actor to take action.
 
 ## Values
+**Multi-select: choose all that apply**
 * Hired : Recently hired
 * Promoted : Recently promoted
 * Lateral move : Lateral move
@@ -74,6 +77,7 @@ Name is an array of strings. Each string should be a unique name given to the th
 **Purpose:** Identifying the specific variety helps assess the resources, capabilities, and tendencies of the actor.
 
 ## Values
+**Multi-select: choose all that apply**
 * Auditor : Auditor
 * Call center : Call center staff
 * Cashier : Cashier, teller, or waiter
