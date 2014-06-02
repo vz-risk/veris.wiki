@@ -59,7 +59,7 @@ These are the enumerations and free-text fields defined in VERIS version 1.3 for
 This is a free-text field.
 
 # Action.malware.name
-**Question text:** Common name or strain
+**Question text:** Common name or strain  
 **Purpose:** Collecting (and hopefully sharing) attributes like these can aid more effective detection and response.
 
 This is a free-text field.
