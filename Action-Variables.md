@@ -148,5 +148,44 @@ _This refers to intermediate assets or services exploited rather than the termin
 
 This is a free-text field.
 
+# Action.social.variety
+**Question text:** What varieties of social tactics were involved?  
+**Purpose:** The specific variety involved is essential to adequately describing the incident, assessing control weaknesses/vulnerabilities, and identifying mitigation strategies.
+
+## Values
+**Multi-select: choose all that apply**
+* Baiting: Baiting (planting infected media)
+* Bribery: Bribery or solicitation
+* Elicitation: Elicitation (subtle extraction of info through conversation)
+* Extortion: Extortion or blackmail
+* Forgery: Forgery or counterfeiting (fake hardware software documents etc)
+* Influence: Influence tactics (Leveraging authority or obligation framing etc)
+* Phishing: Phishing (or any type of *ishing)
+* Pretexting: Pretexting (dialogue leveraging invented scenario)
+* Propaganda: Propaganda or disinformation
+* Scam: Online scam or hoax (e.g. scareware 419 scam auction fraud)
+* Spam: Spam (unsolicited or undesired email and advertisements)
+* Other: Other
+* Unknown: Unknown
+
+# Action.social.vector
+**Question text:** What vectors or communication channels were used?  
+**Purpose:** Because the social tactics can be conducted through different vectors (e.g., pretexting over the phone or in-person), this helps to further establish policies and procedures and educate employees to recognize and resist social tactics.
+
+## Values
+**Multi-select: choose all that apply**
+* Documents: Documents
+* Email: Email
+* IM: Instant messaging
+* In-person: In-person
+* Phone: Phone
+* Removable media: Removable storage media
+* SMS: SMS or texting
+* Social media: Social media or networking
+* Software: Software
+* Website: Website
+* Other: Other
+* Unknown: Unknown
+
 # Notes
 This is just a free-text field where the analyst can record any relevant information that was not adequately described by the other variables or which explains the choices the analyst made in coding the incident.
