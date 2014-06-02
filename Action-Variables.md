@@ -6,32 +6,32 @@ These are the enumerations and free-text fields defined in VERIS version 1.3 for
 ## Values
 **Multi-select: choose all that apply**
 * Adminware: System or network utilities (e.g., PsTools, Netcat)
-* Adware: Adware,
-* Backdoor: Backdoor (enable remote access),
-* Brute force: Brute force attack,
-* C2: Command and control (C2),
-* Capture app data: Capture data from application or system process,
-* Capture stored data: Capture data stored on system disk,
-* Click fraud: Click fraud or Bitcoin mining,
-* Client-side attack: Client-side or browser attack (e.g., redirection, XSS, MitB),
-* Destroy data: Destroy or corrupt stored data,
-* Disable controls: Disable or interfere with security controls,
-* DoS: DoS attack,
-* Downloader: Downloader (pull updates or other malware) ,
-* Exploit vuln: Exploit vulnerability in code (vs misconfig or weakness),
-* Export data: Export data to another site or system,
-* Other: Other,
-* Packet sniffer: Packet sniffer (capture data from network),
-* Password dumper: Password dumper (extract credential hashes),
-* Ram scraper: Ram scraper or memory parser (capture data from volatile memory),
-* Ransomware: Ransomware (encrypt or seize stored data),
-* Rootkit: Rootkit (maintain local privileges and stealth),
-* SQL injection: SQL injection attack,
-* Scan network: Scan or footprint network,
-* Spam: Send spam,
-* Spyware/Keylogger: Spyware, keylogger or form-grabber (capture user input or activity),
-* Unknown: Unknown,
+* Adware: Adware
+* Backdoor: Backdoor (enable remote access)
+* Brute force: Brute force attack
+* C2: Command and control (C2)
+* Capture app data: Capture data from application or system process
+* Capture stored data: Capture data stored on system disk
+* Click fraud: Click fraud or Bitcoin mining
+* Client-side attack: Client-side or browser attack (e.g., redirection, XSS, MitB)
+* Destroy data: Destroy or corrupt stored data
+* Disable controls: Disable or interfere with security controls
+* DoS: DoS attack
+* Downloader: Downloader (pull updates or other malware)
+* Exploit vuln: Exploit vulnerability in code (vs misconfig or weakness)
+* Export data: Export data to another site or system
+* Packet sniffer: Packet sniffer (capture data from network)
+* Password dumper: Password dumper (extract credential hashes)
+* Ram scraper: Ram scraper or memory parser (capture data from volatile memory)
+* Ransomware: Ransomware (encrypt or seize stored data)
+* Rootkit: Rootkit (maintain local privileges and stealth)
+* SQL injection: SQL injection attack
+* Scan network: Scan or footprint network
+* Spam: Send spam
+* Spyware/Keylogger: Spyware, keylogger or form-grabber (capture user input or activity)
 * Worm: Worm (propagate to other systems or devices)
+* Other: Other
+* Unknown: Unknown
 
 # Action.malware.vector
 
