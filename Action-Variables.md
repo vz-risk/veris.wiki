@@ -54,7 +54,7 @@ These are the enumerations and free-text fields defined in VERIS version 1.3 for
 * Unknown: Unknown
 
 # Action.malware.cve
-**Question text:** Enter any CVEs exploited by this malware.
+**Question text:** Enter any CVEs exploited by this malware.  
 **Purpose:** Identifying the specific vulnerability exploited is useful on many levels. It enables one to determine the percentage of malware that exploit vulnerabilities and which ones are exploited. The vulnerability ID also allows for useful secondary metrics like how long the vulnerability was publicly known, whether a patch existed (and for how long), etc.
 
 This is a free-text field.
@@ -141,6 +141,12 @@ _This refers to intermediate assets or services exploited rather than the termin
 * Unknown: Unknown
 * VPN: VPN
 * Web application: Web application
+
+# Action.hacking.cve
+**Question text:** Enter any CVEs exploited through hacking.  
+**Purpose:** Identifying the specific vulnerability exploited is useful on many levels. It enables one to determine the percentage of attacks that exploit vulnerabilities and which ones are exploited. The CVE also allows for useful secondary metrics like how long the vulnerability was publicly known, whether a patch existed (and for how long), etc.
+
+This is a free-text field.
 
 # Notes
 This is just a free-text field where the analyst can record any relevant information that was not adequately described by the other variables or which explains the choices the analyst made in coding the incident.
