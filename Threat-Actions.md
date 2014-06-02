@@ -17,7 +17,7 @@ Hacking is defined within VERIS as all attempts to intentionally access or harm 
 _VERIS classification note: There is an action category for Hacking and for Misuse. Both can utilize similar vectors and achieve similar results; in Misuse, the actor was granted access/privileges (and used them inappropriately), whereas with Hacking, access/privileges are obtained illegitimately._
 
 VERIS version 1.3 defines the following variables for hacking actions:
-* variety __(required)__
+* [variety](Action-Variables#actionhackingvariety) __(required)__
 * vector __(required)__
 * cve
 * [notes](Action-Variables#notes)
