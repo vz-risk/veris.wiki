@@ -5,7 +5,7 @@ Threat actions describe what the threat actor(s) did to cause or contribute to t
 Malware is any malicious software, script, or code run on a device that alters its state or function without the owner’s informed consent. Examples include viruses, worms, spyware, keyloggers, backdoors, etc.
 
 VERIS version 1.3 defines the following variables for malware actions:
-* variety __(required)__
+* [variety](Action-Variables#actionmalwarevariety) __(required)__
 * vector __(required)__
 * cve
 * name
