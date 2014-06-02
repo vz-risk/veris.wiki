@@ -37,6 +37,7 @@ These are the enumerations and free-text fields defined in VERIS version 1.3 for
 **Question text:** What were the vectors or paths of infection?
 **Purpose:** Understanding how malware was introduced into the network or system is essential to assessing control weaknesses/vulnerabilities and identifying mitigation strategies.
 ## Values
+**Multi-select: choose all that apply**
 * Direct install: Directly installed or inserted by threat agent (after system access)
 * Download by malware: Downloaded and installed by local malware
 * Email attachment: Email via user-executed attachment
@@ -73,6 +74,7 @@ _VERIS uses WASC's Threat Classification as a baseline for this list; descriptio
 _The list of hacking varieties is quite long. You may wish to organize them into categories (e.g., “Authentication Attacks”) to aid users. The categories themselves should not be selectable._
 
 ## Values
+**Multi-select: choose all that apply**
 * Abuse of functionality: Abuse of functionality
 * Brute force: Brute force or password guessing attacks
 * Buffer overflow: Buffer overflow
@@ -120,6 +122,25 @@ _The list of hacking varieties is quite long. You may wish to organize them into
 * XPath injection: XPath injection
 * XQuery injection: XQuery injection
 * XSS: Cross-site scripting
+
+# Action.hacking.vector
+**Question text:** What was the vector or path of attack?  
+**Purpose:** The vector of attack supplements information regarding the type selected above. In some cases, the same type of action conducted through different vectors requires very different defenses.
+
+_This refers to intermediate assets or services exploited rather than the terminal point or target asset of the attack._
+
+## Values
+**Multi-select: choose all that apply**
+* 3rd party desktop: 3rd party online desktop sharing (LogMeIn Go2Assist)
+* Backdoor or C2: Backdoor or command and control channel
+* Command shell: Remote shell
+* Desktop sharing: Graphical desktop sharing (RDP VNC PCAnywhere Citrix)
+* Other: Other
+* Partner: Partner connection or credential
+* Physical access: Physical access or connection (i.e. at keyboard or via cable) 
+* Unknown: Unknown
+* VPN: VPN
+* Web application: Web application
 
 # Notes
 This is just a free-text field where the analyst can record any relevant information that was not adequately described by the other variables or which explains the choices the analyst made in coding the incident.
