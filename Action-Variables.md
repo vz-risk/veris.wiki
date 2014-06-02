@@ -64,5 +64,62 @@ This is a free-text field.
 
 This is a free-text field.
 
+# Action.hacking.variety
+_VERIS uses WASC's Threat Classification as a baseline for this list; descriptions of these attacks [can be found there](http://projects.webappsec.org/w/page/13246978/Threat%20Classification). We have considered incorporating or allowing other attack classifications (e.g., [CAPEC](http://capec.mitre.org/), and would appreciate feedback from the community on this._
+
+**Question text:** What varieties or methods of hacking were involved?  
+**Purpose:** The specific variety involved is essential to adequately describing the incident, assessing control weaknesses/vulnerabilities, and identifying mitigation strategies.
+
+_The list of hacking varieties is quite long. You may wish to organize them into categories (e.g., “Authentication Attacks”) to aid users. The categories themselves should not be selectable._
+
+## Values
+* Abuse of functionality: Abuse of functionality
+* Brute force: Brute force or password guessing attacks
+* Buffer overflow: Buffer overflow
+* CSRF: Cross-site request forgery
+* Cache poisoning: Cache poisoning
+* Cryptanalysis: Cryptanalysis
+* DoS: Denial of service
+* Footprinting: Footprinting and fingerprinting
+* Forced browsing: Forced browsing or predictable resource location
+* Format string attack: Format string attack
+* Fuzz testing: Fuzz testing
+* HTTP Response Splitting: HTTP Response Splitting
+* HTTP request smuggling: HTTP request smuggling
+* HTTP request splitting: HTTP request splitting
+* HTTP response smuggling: HTTP response smuggling
+* Integer overflows: Integer overflows
+* LDAP injection: LDAP injection
+* Mail command injection: Mail command injection
+* MitM: Man-in-the-middle attack
+* Null byte injection: Null byte injection
+* OS commanding: OS commanding
+* Offline cracking: Offline password or key cracking (e.g. rainbow tables Hashcat JtR)
+* Other: Other
+* Path traversal: Path traversal
+* Pass-the-hash: Pass-the-hash
+* RFI: Remote file inclusion
+* Reverse engineering: Reverse engineering
+* Routing detour: Routing detour
+* SQLi: SQL injection
+* SSI injection: SSI injection
+* Session fixation: Session fixation
+* Session prediction: Credential or session prediction
+* Session replay: Session replay
+* Soap array abuse: Soap array abuse
+* Special element injection: Special element injection
+* URL redirector abuse: URL redirector abuse
+* Unknown: Unknown
+* Use of backdoor or C2: Use of Backdoor or C2 channel
+* Use of stolen creds: Use of stolen authentication credentials
+* Virtual machine escape: Virtual machine escape
+* XML attribute blowup: XML attribute blowup
+* XML entity expansion: XML entity expansion
+* XML external entities: XML external entities
+* XML injection: XML injection
+* XPath injection: XPath injection
+* XQuery injection: XQuery injection
+* XSS: Cross-site scripting
+
 # Notes
 This is just a free-text field where the analyst can record any relevant information that was not adequately described by the other variables or which explains the choices the analyst made in coding the incident.
