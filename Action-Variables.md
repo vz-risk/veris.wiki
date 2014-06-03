@@ -214,5 +214,37 @@ _Technically speaking, the human targets of a social attack should be represente
 * Other: Other
 * Unknown: Unknown
 
+# Action.misuse.variety
+**Question text:** What varieties of misuse were involved?  
+**Purpose:** The specific variety involved is essential to adequately describing the incident, assessing control weaknesses/vulnerabilities, and identifying mitigation strategies.
+
+## Values
+**Multi-select: choose all that apply**
+Data mishandling: Handling of data in an unapproved manner
+Email misuse: Inappropriate use of email or IM
+Illicit content: Storage or distribution of illicit content
+Knowledge abuse: Abuse of private or entrusted knowledge
+Net misuse: Inappropriate use of network or Web access
+Possession abuse: Abuse of physical access to asset
+Privilege abuse: Abuse of system access privileges
+Unapproved hardware: Use of unapproved hardware or devices
+Unapproved software: Use of unapproved software or services
+Unapproved workaround: Unapproved workaround or shortcut
+Other:  Other
+Unknown: Unknown
+
+# Action.misuse.vector
+**Question text:** What vectors or access methods were misused?  
+**Purpose:** Identifying the vector helps to further establish policies and procedures to deter, prevent, and detect misuse.
+
+## Values
+**Multi-select: choose all that apply**
+LAN access: Local network access within corporate facility
+Non-corporate: Non-corporate facilities or networks
+Physical access: Physical access within corporate facility
+Remote access: Remote access connection to corporate network (i.e. VPN)
+Other: Other
+Unknown: Unknown
+
 # Notes
 This is just a free-text field where the analyst can record any relevant information that was not adequately described by the other variables or which explains the choices the analyst made in coding the incident.
