@@ -5,13 +5,13 @@ The assets which were affected in the incident are modeled in an array called as
 # Asset.assets
 The list of affected organizational assets is called 'assets' and is represented as an array of items in the 'asset' root field. Just remember that the incident has one asset object and within that object is a list of affected assets. Each item in the list must have one variety and may also have an amount listed.
 
-## variety
+## Asset.assets.x.variety
 blah
-## amount
+## Asset.assets.x.amount
 blah
 
-# Cloud
+# Asset.cloud
 
-# Country
+# Asset.country
 
-# Governance
+# Asset.governance
