@@ -187,5 +187,32 @@ This is a free-text field.
 * Other: Other
 * Unknown: Unknown
 
+# Action.social.target
+**Question text:** Who was the target of these social tactics?  
+**Purpose:** Knowing who is targeted helps to focus policies and procedures and better educate appropriate employees to recognize and resist social attacks.
+
+_Technically speaking, the human targets of a social attack should be represented as an Asset (People category ) in the A4 model. We ask specifically for it here because many forget to include them in the assets section. Please indulge us and pardon the redundancy._
+
+## Values
+**Multi-select: choose all that apply**
+* Auditor: Auditor
+* Call center: Call center staff
+* Cashier: Cashier teller or waiter
+* Customer: Customer (B2C)
+* Developer: Software developer
+* End-user: End-user or regular employee
+* Executive: Executive or upper management
+* Finance: Finance or accounting staff
+* Former employee: Former employee
+* Guard: Security guard
+* Helpdesk: Helpdesk staff
+* Human resources: Human resources staff
+* Maintenance: Maintenance or janitorial staff
+* Manager: Manager or supervisor
+* Partner: Partner (B2B)
+* System admin: System or network administrator
+* Other: Other
+* Unknown: Unknown
+
 # Notes
 This is just a free-text field where the analyst can record any relevant information that was not adequately described by the other variables or which explains the choices the analyst made in coding the incident.
