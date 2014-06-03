@@ -28,7 +28,7 @@ Social tactics employ deception, manipulation, intimidation, etc to exploit the 
 VERIS version 1.3 defines the following variables for social actions:
 * [variety](Action-Variables#actionsocialvariety) __(required)__
 * [vector](Action-Variables#actionsocialvector) __(required)__
-* target __(required)__
+* [target](Action-Variables#actionsocialtarget) __(required)__
 * [notes](Action-Variables#notes)
 
 # Misuse
