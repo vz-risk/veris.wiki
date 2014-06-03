@@ -1,7 +1,7 @@
 These are the enumerations and free-text fields defined in VERIS version 1.3 for subfields in Malware, Hacking, Social, Misuse, Physical, Error, and Environmental actions.
 
 # Action.malware.variety
-**Question text:** What varieties or functions of malware were involved?
+**Question text:** What varieties or functions of malware were involved?  
 **Purpose:** In the short term, variety is necessary to adequately describe the incident and its ramifications. In the long term, it gives insight into the evolving nature of malware and how criminals use it.
 ## Values
 **Multi-select: choose all that apply**
