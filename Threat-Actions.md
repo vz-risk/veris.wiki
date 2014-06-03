@@ -47,8 +47,8 @@ Physical actions encompass deliberate threats that involve proximity, possession
 _VERIS classification note: Natural hazards and power failures are often classified under physical threats. We include such events in the Environmental category and restrict the Physical category to intentional actions perpetrated by a human actor. This is done for several reasons, including the assessment of threat frequency and the alignment of controls._
 
 VERIS version 1.3 defines the following variables for physical actions:
-* variety __(required)__
-* vector __(required)__
+* [variety](Action-Variables#actionphysicalvariety) __(required)__
+* [vector](Action-Variables#actionphysicalvector) __(required)__
 * [notes](Action-Variables#notes)
 
 # Error
