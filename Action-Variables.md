@@ -288,5 +288,76 @@ _Technically speaking, the human targets of a social attack should be represente
 * Other: Other
 * Unknown: Unknown
 
+# Action.error.variety
+**Question text:** What varieties of errors were involved?  
+**Purpose:** The specific variety involved is essential to adequately describing the incident, assessing control weaknesses/vulnerabilities, and identifying mitigation strategies.
+
+## Values
+**Multi-select: choose all that apply**
+* Capacity shortage: Poor capacity planning
+* Classification error: Classification or labeling error
+* Data entry error: Data entry error
+* Disposal error: Disposal error
+* Gaffe: Gaffe (social or verbal slip)
+* Loss: Loss or misplacement
+* Maintenance error: Maintenance error
+* Malfunction: Technical malfunction or glitch
+* Misconfiguration: Misconfiguration
+* Misdelivery: Misdelivery (direct or deliver to wrong recipient)
+* Misinformation: Misinformation (unintentionally giving false info)
+* Omission: Omission (something intended but not done)
+* Physical accidents: Physical accidents (e.g. drops bumps spills)
+* Programming error: Programming error (flaws or bugs in custom code)
+* Publishing error: Publishing error (private info to public doc or site)
+* Other: Other
+* Unknown: Unknown
+
+# Action.error.vector
+**Question text:** Why did these errors occur?  
+**Purpose:** Helps establish policies and procedures and educate employees on how errors can be avoided.
+
+## Values
+**Multi-select: choose all that apply**
+* Carelessness: Carelessness
+* Inadequate personnel: Inadequate or insufficient personnel
+* Inadequate processes: Inadequate or insufficient processes
+* Inadequate technology: Inadequate or insufficient technology resources
+* Random error: Random error (no reason no fault)
+* Other: Other
+* Unknown: Unknown
+
+# Action.environmental.variety
+**Question text:** What varieties of environmental events were involved?  
+**Purpose:** Helps establish strategies to avoid or recover from environmental events.
+
+## Values
+**Multi-select: choose all that apply**
+* Deterioration: Deterioration and degradation
+* EMI: Electromagnetic interference (EMI)
+* ESD: Electrostatic discharge (ESD)
+* Earthquake: Earthquake
+* Fire: Fire
+* Flood: Flood
+* Hazmat: Hazardous material
+* Humidity: Humidity
+* Hurricane: Hurricane
+* Ice: Ice and snow
+* Landslide: Landslide
+* Leak: Water leak
+* Lightning: Lightning
+* Meteorite: Meteorite
+* Particulates: Particulate matter (e.g. dust smoke)
+* Pathogen: Pathogen
+* Power failure: Power failure or fluctuation
+* Temperature: Extreme temperature
+* Tornado: Tornado
+* Tsunami: Tsunami
+* Vermin: Vermin
+* Volcano: Volcanic eruption
+* Wind: Wind
+* Other: Other
+* Unknown: Unknown
+
+
 # Notes
 This is just a free-text field where the analyst can record any relevant information that was not adequately described by the other variables or which explains the choices the analyst made in coding the incident.
