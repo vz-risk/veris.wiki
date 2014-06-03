@@ -220,18 +220,18 @@ _Technically speaking, the human targets of a social attack should be represente
 
 ## Values
 **Multi-select: choose all that apply**
-Data mishandling: Handling of data in an unapproved manner
-Email misuse: Inappropriate use of email or IM
-Illicit content: Storage or distribution of illicit content
-Knowledge abuse: Abuse of private or entrusted knowledge
-Net misuse: Inappropriate use of network or Web access
-Possession abuse: Abuse of physical access to asset
-Privilege abuse: Abuse of system access privileges
-Unapproved hardware: Use of unapproved hardware or devices
-Unapproved software: Use of unapproved software or services
-Unapproved workaround: Unapproved workaround or shortcut
-Other:  Other
-Unknown: Unknown
+* Data mishandling: Handling of data in an unapproved manner
+* Email misuse: Inappropriate use of email or IM
+* Illicit content: Storage or distribution of illicit content
+* Knowledge abuse: Abuse of private or entrusted knowledge
+* Net misuse: Inappropriate use of network or Web access
+* Possession abuse: Abuse of physical access to asset
+* Privilege abuse: Abuse of system access privileges
+* Unapproved hardware: Use of unapproved hardware or devices
+* Unapproved software: Use of unapproved software or services
+* Unapproved workaround: Unapproved workaround or shortcut
+* Other:  Other
+* Unknown: Unknown
 
 # Action.misuse.vector
 **Question text:** What vectors or access methods were misused?  
@@ -239,12 +239,54 @@ Unknown: Unknown
 
 ## Values
 **Multi-select: choose all that apply**
-LAN access: Local network access within corporate facility
-Non-corporate: Non-corporate facilities or networks
-Physical access: Physical access within corporate facility
-Remote access: Remote access connection to corporate network (i.e. VPN)
-Other: Other
-Unknown: Unknown
+* LAN access: Local network access within corporate facility
+* Non-corporate: Non-corporate facilities or networks
+* Physical access: Physical access within corporate facility
+* Remote access: Remote access connection to corporate network (i.e. VPN)
+* Other: Other
+* Unknown: Unknown
+
+# Action.physical.variety
+**Question text:** What varieties of physical attacks were involved?  
+**Purpose:** The specific variety involved is essential to adequately describing the incident, assessing control weaknesses/vulnerabilities, and identifying mitigation strategies.
+
+## Values
+**Multi-select: choose all that apply**
+* Assault: Assault (threats or acts of physical violence)
+* Bypassed controls: Bypassed physical barriers or controls
+* Disabled controls: Disabled physical barriers or controls
+* Connection: Connection
+* Destruction: Destruction (deliberate damaging or disabling)
+* Skimmer: Installing card skimming device
+* Snooping: Snooping (sneak about to gain info or access)
+* Surveillance: Surveillance (monitoring and observation)
+* Tampering: Tampering (alter physical form or function)
+* Theft: Theft (taking assets without permission)
+* Wiretapping: Wiretapping (Physical tap to comms line)
+* Other: Other
+* Unknown: Unknown
+
+# Action.physical.vector
+**Question text:** How was access gained to the location(s)?  
+**Purpose:** The way in which physical access was obtained has a direct bearing on which controls can effectively prevent it.
+
+## Values
+**Multi-select: choose all that apply**
+* Partner facility: Partner facility or area
+* Partner vehicle: Partner vehicle (e.g. delivery truck)
+* Personal residence: Personal residence
+* Personal vehicle: Personal vehicle
+* Public facility: Public facility or area
+* Public vehicle: Public vehicle (e.g. plane taxi)
+* Privileged access: Held privileged access to location
+* Uncontrolled location: The location was uncontrolled (public)
+* Victim grounds: Victim outdoor grounds
+* Victim public area: Victim public or customer area (e.g. lobby storefront)
+* Victim secure area: Victim high security area (e.g. server room R&D labs)
+* Victim work area: Victim private or work area (e.g. office space)
+* Visitor privileges: Given temporary visitor access
+* Other: Other
+* Unknown: Unknown
 
 # Notes
 This is just a free-text field where the analyst can record any relevant information that was not adequately described by the other variables or which explains the choices the analyst made in coding the incident.
