@@ -37,8 +37,8 @@ Misuse is defined as the use of entrusted organizational resources or privileges
 _VERIS classification note: There is an action category for Hacking and for Misuse. Both can utilize similar vectors and achieve similar results; in Misuse, the actor was granted access/privileges (and used them inappropriately), whereas with Hacking, access/privileges are obtained illegitimately._
 
 VERIS version 1.3 defines the following variables for misuse actions:
-* variety __(required)__
-* vector __(required)__
+* [variety](Action-Variables#actionmisusevariety) __(required)__
+* [vector](Action-Variables#actionmisusevector) __(required)__
 * [notes](Action-Variables#notes)
 
 # Physical
