@@ -34,7 +34,7 @@ These are the enumerations and free-text fields defined in VERIS version 1.3 for
 * Unknown: Unknown
 
 # Action.malware.vector
-**Question text:** What were the vectors or paths of infection?
+**Question text:** What were the vectors or paths of infection?  
 **Purpose:** Understanding how malware was introduced into the network or system is essential to assessing control weaknesses/vulnerabilities and identifying mitigation strategies.
 ## Values
 **Multi-select: choose all that apply**
