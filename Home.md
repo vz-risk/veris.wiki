@@ -8,4 +8,6 @@ This wiki supplements the [main VERIS JSON schema](https://github.com/vz-risk/ve
 
 ***
 
-* The VERIS Community Database (VCDB) is an open and free repository of publicly-reported security incidents in VERIS format. You can grab the [raw data](https://github.com/vz-risk/VCDB) or use an [interactive dashboard](http://vcdb.org/explore.html).
+**The VERIS Community Database** (VCDB) is an open and free repository of publicly-reported security incidents in VERIS format. You can grab the [raw data](https://github.com/vz-risk/VCDB) or use an [interactive dashboard](http://vcdb.org/explore.html).
+
+**Verizon's Data Breach Investigations Reports** (DBIR) contain statistics from thousands of incidents classified using VERIS, and are [available here](http://www.verizonenterprise.com/DBIR/).
