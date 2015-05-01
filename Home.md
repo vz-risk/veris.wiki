@@ -4,8 +4,8 @@ The Vocabulary for Event Recording and Incident Sharing (VERIS) was designed spe
 
 The data points defined within VERIS don't represent everything one might collect regarding a security incident. Instead, VERIS attempts to strike a balance between usefulness and completeness. If something is interesting from a research standpoint but does not directly provide security management with actionable information, it is likely not included. In certain sections, we identify additional metrics that, while not formally included, might be of interest should users desire to collect them. Done properly, VERIS can create not only a view of what happened in a specific incident, but allow the incident to be viewed in context with a broader body of knowledge.
 
-This wiki supplements the [main VERIS JSON schema](https://github.com/vz-risk/veris/blob/master/verisc.json) by providing additional guidance to users and developers.
+This wiki supplements the [main VERIS JSON schema](https://github.com/vz-risk/veris/blob/master/verisc.json) by providing additional guidance to users and developers. We suggest starting with the [VERIS Overview](https://github.com/vz-risk/veris/wiki/VERIS-Overview) section and proceed as you like from there. You may also want to check out some of the additional resources below.
 
 ***
 
-working...
+* The VERIS Community Database (VCDB) is an open and free repository of publicly-reported security incidents in VERIS format. You can grab the [raw data](https://github.com/vz-risk/VCDB) or use an [interactive dashboard](http://vcdb.org/explore.html).
