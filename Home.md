@@ -12,4 +12,4 @@ This wiki supplements the [main VERIS JSON schema](https://github.com/vz-risk/ve
 
 **Verizon's Data Breach Investigations Reports** (DBIR) contain statistics from thousands of incidents classified using VERIS, and are [available here](http://www.verizonenterprise.com/DBIR/).
 
-This [example input form](https://incident.veriscommunity.net/s3/example) shows how a web-based survey _can_ be used to record/report security incidents using the VERIS framework in an efficient and repeatable manner. We chose SurveyGizmo simply because it demonstrates that a VERIS-compliant data entry form can be created using off-the-shelf survey tools or any software that allows creation of custom forms.
+This example input form shows how a [web-based survey](https://incident.veriscommunity.net/s3/example) _can_ be used to record/report security incidents using the VERIS framework in an efficient and repeatable manner. We chose SurveyGizmo simply because it demonstrates that a VERIS-compliant data entry form can be created using off-the-shelf survey tools or any software that allows creation of custom forms.
