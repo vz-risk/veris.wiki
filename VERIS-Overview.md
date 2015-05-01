@@ -1,4 +1,12 @@
-VERIS is made up of sub-sections for capturing metadata about a security incident and free form text fields for capturing information that doesn't fit well in the other fields. The VERIS framework consists of high-level fields from the A4 Model (an Actor takes an Action against an Asset's Attributes). Additionally, the framework collects information about the victim organization, the timeline of the event, impact, discovery, and incident tracking. VERIS also includes a free-for-all section where organizations can add variables that they want to collect that are not included in the framework.
+This wiki supplements the [main VERIS JSON schema](https://github.com/vz-risk/veris/blob/master/verisc.json) by providing additional guidance to users and developers. VERIS can be organized into five major sections, each designed to capture a different aspect of the incident narrative. When viewed in aggregate, they give the business a tangible idea of cause and severity. The five sections are:
+
+* Incident Tracking
+* Victim Demographics
+* Incident Description
+* Discovery & Response
+* Impact Assessment
+
+For each variable included in the schema, a repeating set of information is given here including suggested text questions, user and developer notes, why we think it's important, etc. VERIS also includes a free-for-all section where organizations can add variables that they want to collect that are not included in the framework.
 
 # Actor 
 _View the main article on the [actor](Threat Actors) fields._
