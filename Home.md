@@ -6,9 +6,7 @@ The Vocabulary for Event Recording and Incident Sharing (VERIS) was designed spe
 
 The data points defined within VERIS don't represent everything one might collect regarding a security incident. Instead, VERIS attempts to strike a balance between usefulness and completeness. If something is interesting from a research standpoint but does not directly provide security management with actionable information, it is likely not included. In certain sections, we identify additional metrics that, while not formally included, might be of interest should users desire to collect them. Done properly, VERIS can create not only a view of what happened in a specific incident, but allow the incident to be viewed in context with a broader body of knowledge.
 
-
 ***
-
 
 VERIS can be organized into five major sections, each designed to capture a different aspect of the incident narrative. When viewed in aggregate, they give the business a tangible idea of cause and severity. The five sections are:
 
@@ -19,6 +17,16 @@ VERIS can be organized into five major sections, each designed to capture a diff
 * Impact Assessment
 
 For each variable included in the schema, a repeating set of information is given here including suggested text questions, user and developer notes, why we think it's important, etc. VERIS also includes a free-for-all section where organizations can add variables that they want to collect that are not included in the framework.
+
+# Incident Tracking
+_View the main article on the [incident tracking](incident tracking) fields._
+
+This section captures general information about the incident. The main purpose is allow organizations to identify, store, and retrieve incidents over time.
+
+# Victim Demographics
+_View the main article on the [victim](victim) fields._
+
+The Victim Demographics section describes (but does not identify) the organization affected by the incident. The primary purpose is to aid comparisons between different types of organizations (across industries, sizes, regions, etc) or departments within a single organization. While any number of organizational characteristics could be tracked, those listed below provide an adequate basis for interesting and useful comparisons.
 
 # Actor 
 _View the main article on the [actor](Threat Actors) fields._
@@ -34,22 +42,11 @@ Threat actions describe what the threat actor(s) did to cause or contribute to t
 _View the main article on the [asset](asset) fields._
 
 Assets are the organization's resources which were affected by the security incident and can include technology, personally-owned devices, paper records, or even people. “Affected” refers to any loss of confidentiality/possession, integrity/authenticity, availability/utility (primary security attributes). Naturally, an incident can involve multiple assets and affect multiple attributes of those assets.
+
 # Attribute
 _View the main article on the [attribute](attribute) fields._
 
 Attributes are the qualities, characteristics, and properties of the previously-identified assets that were compromised during the incident. VERIS uses a paired version of the six primary security attributes of confidentiality/possession, integrity/authenticity, availability/utility. An extension of the “C-I-A Triad,” they are commonly called the “Parkerian Hexad,” after their originator, Donn Parker. Multiple attributes can be affected for any one asset and each attribute contains different metrics.
-
-# Incident Tracking
-_View the main article on the [incident tracking](incident tracking) fields._
-
-This section captures general information about the incident. The main purpose is allow organizations to identify, store, and retrieve incidents over time.
-
-# Victim Demographics
-_View the main article on the [victim](victim) fields._
-
-The Victim Demographics section describes (but does not identify) the organization affected by the incident. The primary purpose is to aid comparisons between different types of organizations (across industries, sizes, regions, etc) or departments within a single organization. While any number of organizational characteristics could be tracked, those listed below provide an adequate basis for interesting and useful comparisons.
-
-Organizations using VERIS to track incidents internally may (depending on circumstances) want to pre-populate some or all of the demographic variables rather than prompting the user for them upon each submission.
 
 # Discovery & Response
 _View the main article on the [response](response) fields._
