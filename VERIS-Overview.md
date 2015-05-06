@@ -1,14 +1,15 @@
-VERIS can be organized into five major sections, each designed to capture a different aspect of the incident narrative. When viewed in aggregate, they give the business a tangible idea of cause and severity. The five sections are:
+VERIS can be organized into six major sections, each designed to capture a different aspect of the incident narrative. When viewed in aggregate, they give the business a tangible idea of cause and severity. The five sections are:
 
-* Incident Tracking
-* Victim Demographics
-* Incident Description
-* Discovery & Response
-* Impact Assessment
+* Summary
+* Victim
+* Event
+* Response
+* Impact
+* Plus
 
 For each variable included in the schema, a repeating set of information is given here including suggested text questions, user and developer notes, why we think it's important, etc. VERIS also includes a free-for-all section where organizations can add variables that they want to collect that are not included in the framework.
 
-# Incident Tracking
+# Summary
 _View the main article on the [incident tracking](incident tracking) fields._
 
 This section captures general information about the incident. The main purpose is allow organizations to identify, store, and retrieve incidents over time.
